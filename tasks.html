@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tasks | Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <h2>Study Planner ♡</h2>
+        <button class="close-btn" id="closeMenu">×</button>
+    </div>
+    <p class="menu-label">MENU</p>
+    <nav class="sidebar-nav">
+        <a href="index.html" class="nav-link"><span class="nav-icon">⌂</span><span data-en="Home" data-fr="Accueil">Home</span></a>
+        <a href="tasks.html" class="nav-link active"><span class="nav-icon">✎</span><span data-en="My Tasks" data-fr="Mes tâches">My Tasks</span></a>
+        <a href="schedule.html" class="nav-link"><span class="nav-icon">▦</span><span data-en="Schedule" data-fr="Planning">Schedule</span></a>
+        <a href="exams.html" class="nav-link"><span class="nav-icon">▤</span><span data-en="Exams" data-fr="Examens">Exams</span></a>
+        <a href="about.html" class="nav-link"><span class="nav-icon">♡</span><span data-en="About" data-fr="À propos">About</span></a>
+    </nav>
+    <div class="sidebar-bottom">♡ Study hard, dream big ♡</div>
+</aside>
+
+<div class="overlay" id="overlay"></div>
+
+<header class="top-header">
+    <div class="header-left">
+        <button class="menu-btn" id="openMenu">☰</button>
+        <h2 class="logo">Study Planner <span>♡</span></h2>
+    </div>
+    <button class="language-btn" id="languageBtn">FR</button>
+</header>
+
+<main class="container">
+
+    <section class="page-banner">
+        <div class="page-banner-text">
+            <h1 data-en="My Tasks ♡" data-fr="Mes tâches ♡">My Tasks ♡</h1>
+            <p data-en="Organize your daily activities and stay productive."
+               data-fr="Organisez vos activités quotidiennes et restez productive.">
+                Organize your daily activities and stay productive.
+            </p>
+        </div>
+        <img src="images/tasks.png" alt="Task illustration">
+    </section>
+
+    <section class="page-content">
+        <h2 data-en="Add a New Task" data-fr="Ajouter une tâche">
+            Add a New Task
+        </h2>
+
+        <form class="planner-form" id="taskForm">
+
+            <input type="text" id="taskName"
+                   placeholder="Task name" required>
+
+            <input type="text" id="taskSubject"
+                   placeholder="Subject" required>
+
+            <input type="date" id="taskDate" required>
+
+            <button type="submit" class="planner-btn full-width"
+                    data-en="+ Add Task" data-fr="+ Ajouter">
+                + Add Task
+            </button>
+
+        </form>
+    </section>
+
+    <section class="page-content">
+        <h2 data-en="My Task List" data-fr="Ma liste de tâches">
+            My Task List
+        </h2>
+        <div class="task-list" id="taskList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Study Planner | Made with ♡</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

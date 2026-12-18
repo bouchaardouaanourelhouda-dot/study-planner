@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar" id="sidebar">
+
+    <div class="sidebar-header">
+        <h2>Study Planner ♡</h2>
+        <button class="close-btn" id="closeMenu">×</button>
+    </div>
+
+    <p class="menu-label">MENU</p>
+
+    <nav class="sidebar-nav">
+        <a href="index.html" class="nav-link active">
+            <span class="nav-icon">⌂</span>
+            <span data-en="Home" data-fr="Accueil">Home</span>
+        </a>
+
+        <a href="tasks.html" class="nav-link">
+            <span class="nav-icon">✎</span>
+            <span data-en="My Tasks" data-fr="Mes tâches">My Tasks</span>
+        </a>
+
+        <a href="schedule.html" class="nav-link">
+            <span class="nav-icon">▦</span>
+            <span data-en="Schedule" data-fr="Planning">Schedule</span>
+        </a>
+
+        <a href="exams.html" class="nav-link">
+            <span class="nav-icon">▤</span>
+            <span data-en="Exams" data-fr="Examens">Exams</span>
+        </a>
+
+        <a href="about.html" class="nav-link">
+            <span class="nav-icon">♡</span>
+            <span data-en="About" data-fr="À propos">About</span>
+        </a>
+    </nav>
+
+    <div class="sidebar-bottom">♡ Study hard, dream big ♡</div>
+</aside>
+
+<div class="overlay" id="overlay"></div>
+
+<!-- HEADER -->
+<header class="top-header">
+    <div class="header-left">
+        <button class="menu-btn" id="openMenu">☰</button>
+        <h2 class="logo">Study Planner <span>♡</span></h2>
+    </div>
+    <button class="language-btn" id="languageBtn">FR</button>
+</header>
+
+<!-- MAIN -->
+<main class="container">
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <span class="welcome-label"
+                  data-en="YOUR STUDY SPACE"
+                  data-fr="VOTRE ESPACE D'ÉTUDE">
+                YOUR STUDY SPACE
+            </span>
+
+            <h1 data-en="Hello, Student! ♡"
+                data-fr="Bonjour, étudiante ! ♡">
+                Hello, Student! ♡
+            </h1>
+
+            <p data-en="Organize your studies, stay focused and make your dreams come true."
+               data-fr="Organisez vos études, restez concentrée et réalisez vos rêves.">
+                Organize your studies, stay focused and make your dreams come true.
+            </p>
+
+            <div class="date" id="currentDate"></div>
+
+            <a href="tasks.html" class="primary-btn"
+               data-en="Get Started →"
+               data-fr="Commencer →">
+                Get Started →
+            </a>
+
+        </div>
+
+        <img src="images/home.png"
+             alt="Student studying"
+             class="hero-image">
+
+    </section>
+
+
+    <section class="quick-section">
+
+        <div class="section-title">
+            <div>
+                <h2 data-en="Explore Your Space"
+                    data-fr="Explorez votre espace">
+                    Explore Your Space
+                </h2>
+
+                <p data-en="Everything you need to organize your studies."
+                   data-fr="Tout pour organiser vos études.">
+                    Everything you need to organize your studies.
+                </p>
+            </div>
+        </div>
+
+        <div class="quick-grid">
+
+            <a href="tasks.html" class="quick-card">
+                <div class="card-icon pink-icon">✎</div>
+                <h3 data-en="My Tasks" data-fr="Mes tâches">My Tasks</h3>
+                <p data-en="Manage your daily tasks."
+                   data-fr="Gérez vos tâches quotidiennes.">
+                    Manage your daily tasks.
+                </p>
+                <span class="card-arrow">→</span>
+            </a>
+
+            <a href="schedule.html" class="quick-card">
+                <div class="card-icon purple-icon">▦</div>
+                <h3 data-en="Schedule" data-fr="Planning">Schedule</h3>
+                <p data-en="Plan your study sessions."
+                   data-fr="Planifiez vos séances d'étude.">
+                    Plan your study sessions.
+                </p>
+                <span class="card-arrow">→</span>
+            </a>
+
+            <a href="exams.html" class="quick-card">
+                <div class="card-icon peach-icon">▤</div>
+                <h3 data-en="Exams" data-fr="Examens">Exams</h3>
+                <p data-en="Prepare for your exams."
+                   data-fr="Préparez vos examens.">
+                    Prepare for your exams.
+                </p>
+                <span class="card-arrow">→</span>
+            </a>
+
+            <a href="about.html" class="quick-card">
+                <div class="card-icon rose-icon">♡</div>
+                <h3 data-en="About" data-fr="À propos">About</h3>
+                <p data-en="Discover our project."
+                   data-fr="Découvrez notre projet.">
+                    Discover our project.
+                </p>
+                <span class="card-arrow">→</span>
+            </a>
+
+        </div>
+    </section>
+
+
+    <section class="progress-section">
+
+        <h2 data-en="Your Study Progress"
+            data-fr="Votre progression">
+            Your Study Progress
+        </h2>
+
+        <p data-en="Every small step counts!"
+           data-fr="Chaque petit pas compte !">
+            Every small step counts!
+        </p>
+
+        <div class="progress-grid">
+
+            <div class="progress-card">
+                <span class="progress-icon">✎</span>
+                <div>
+                    <p data-en="Total Tasks" data-fr="Total des tâches">Total Tasks</p>
+                    <h3 id="totalTasks">0</h3>
+                </div>
+            </div>
+
+            <div class="progress-card">
+                <span class="progress-icon">✓</span>
+                <div>
+                    <p data-en="Completed" data-fr="Terminées">Completed</p>
+                    <h3 id="completedTasks">0</h3>
+                </div>
+            </div>
+
+            <div class="progress-card">
+                <span class="progress-icon">♡</span>
+                <div>
+                    <p data-en="Remaining" data-fr="Restantes">Remaining</p>
+                    <h3 id="remainingTasks">0</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="quote">
+        <h2>♡ Believe in yourself ♡</h2>
+        <p data-en="Little by little, a little becomes a lot."
+           data-fr="Petit à petit, on avance vers ses rêves.">
+            Little by little, a little becomes a lot.
+        </p>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Study Planner | Made with ♡</p>
+    <p>Designed & Developed by BOUCHAAR Douaa Nour El Houda</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

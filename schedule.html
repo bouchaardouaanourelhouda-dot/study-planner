@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Planner | Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="top-header">
+        <div class="header-left">
+            <button class="menu-btn" id="openMenu" aria-label="Open menu">☰</button>
+            <h2 class="logo">Study <span>Planner</span></h2>
+        </div>
+
+        <button class="language-btn" id="languageBtn">FR</button>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2>Study Planner</h2>
+            <button class="close-btn" id="closeMenu">×</button>
+        </div>
+
+        <p class="menu-label">MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="nav-link">
+                <span class="nav-icon">⌂</span>
+                <span data-en="Home" data-fr="Accueil">Home</span>
+            </a>
+
+            <a href="tasks.html" class="nav-link">
+                <span class="nav-icon">✓</span>
+                <span data-en="My Tasks" data-fr="Mes tâches">My Tasks</span>
+            </a>
+
+            <a href="schedule.html" class="nav-link active">
+                <span class="nav-icon">▦</span>
+                <span data-en="Schedule" data-fr="Emploi du temps">Schedule</span>
+            </a>
+
+            <a href="exams.html" class="nav-link">
+                <span class="nav-icon">✎</span>
+                <span data-en="Exams" data-fr="Examens">Exams</span>
+            </a>
+
+            <a href="about.html" class="nav-link">
+                <span class="nav-icon">♡</span>
+                <span data-en="About" data-fr="À propos">About</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Make every day count ♡</p>
+        </div>
+    </aside>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <div class="page-banner-text">
+                <h1 data-en="My Study Schedule"
+                    data-fr="Mon emploi du temps">
+                    My Study Schedule
+                </h1>
+
+                <p data-en="Organize your study sessions and create your own weekly timetable."
+                   data-fr="Organisez vos séances d'étude et créez votre propre emploi du temps hebdomadaire.">
+                    Organize your study sessions and create your own weekly timetable.
+                </p>
+            </div>
+
+            <img src="images/schedule.png" alt="Study Schedule">
+        </section>
+
+        <!-- ADD SESSION FORM -->
+        <section class="page-content">
+
+            <h2 data-en="Add a Study Session"
+                data-fr="Ajouter une séance">
+                Add a Study Session
+            </h2>
+
+            <form id="scheduleForm" class="planner-form">
+
+                <select id="scheduleDay" required>
+                    <option value="" data-en="Choose a day"
+                            data-fr="Choisir un jour">Choose a day</option>
+
+                    <option value="Saturday" data-en="Saturday"
+                            data-fr="Samedi">Saturday</option>
+
+                    <option value="Sunday" data-en="Sunday"
+                            data-fr="Dimanche">Sunday</option>
+
+                    <option value="Monday" data-en="Monday"
+                            data-fr="Lundi">Monday</option>
+
+                    <option value="Tuesday" data-en="Tuesday"
+                            data-fr="Mardi">Tuesday</option>
+
+                    <option value="Wednesday" data-en="Wednesday"
+                            data-fr="Mercredi">Wednesday</option>
+
+                    <option value="Thursday" data-en="Thursday"
+                            data-fr="Jeudi">Thursday</option>
+                </select>
+
+                <input type="text"
+                       id="scheduleSubject"
+                       placeholder="Subject name"
+                       data-en-placeholder="Subject name"
+                       data-fr-placeholder="Nom de la matière"
+                       required>
+
+                <div class="schedule-time-field">
+                    <label for="scheduleStart"
+                           data-en="Start time"
+                           data-fr="Heure de début">Start time</label>
+
+                    <input type="time" id="scheduleStart" required>
+                </div>
+
+                <div class="schedule-time-field">
+                    <label for="scheduleEnd"
+                           data-en="End time"
+                           data-fr="Heure de fin">End time</label>
+
+                    <input type="time" id="scheduleEnd" required>
+                </div>
+
+                <input type="text"
+                       id="scheduleRoom"
+                       placeholder="Room (optional)"
+                       data-en-placeholder="Room (optional)"
+                       data-fr-placeholder="Salle (facultatif)">
+
+                <button type="submit"
+                        class="planner-btn full-width"
+                        id="scheduleSubmitBtn"
+                        data-en="Add to Schedule"
+                        data-fr="Ajouter à l'emploi du temps">
+                    Add to Schedule
+                </button>
+
+                <button type="button"
+                        class="cancel-edit-btn full-width"
+                        id="cancelScheduleEdit"
+                        style="display:none"
+                        data-en="Cancel"
+                        data-fr="Annuler">
+                    Cancel
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- WEEKLY TABLE -->
+        <section class="page-content">
+
+            <div class="schedule-heading">
+                <div>
+                    <h2 data-en="My Weekly Timetable"
+                        data-fr="Mon emploi du temps hebdomadaire">
+                        My Weekly Timetable
+                    </h2>
+
+                    <p data-en="Your sessions will appear here after you add them."
+                       data-fr="Vos séances apparaîtront ici après leur ajout.">
+                        Your sessions will appear here after you add them.
+                    </p>
+                </div>
+            </div>
+
+            <div class="table-container">
+
+                <table class="schedule-table">
+
+                    <thead>
+                        <tr>
+                            <th data-en="Day" data-fr="Jour">Day</th>
+                            <th data-en="Subject" data-fr="Matière">Subject</th>
+                            <th data-en="Start" data-fr="Début">Start</th>
+                            <th data-en="End" data-fr="Fin">End</th>
+                            <th data-en="Room" data-fr="Salle">Room</th>
+                            <th data-en="Actions" data-fr="Actions">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="scheduleList">
+                        <!-- JavaScript will add your sessions here -->
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="schedule-count" id="scheduleCount">
+                0 sessions
+            </p>
+
+        </section>
+
+        <!-- QUOTE -->
+        <section class="quote">
+            <h2 data-en="Stay Organized!"
+                data-fr="Restez organisé(e) !">
+                Stay Organized!
+            </h2>
+
+            <p data-en="A well-planned day leads to a successful future."
+               data-fr="Une journée bien organisée mène à un avenir réussi.">
+                A well-planned day leads to a successful future.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Designed & Developed by BOUCHAAR Douaa Nour El Houda</p>
+        <p>Study Planner © 2026 - All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

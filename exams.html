@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exams | Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <h2>Study Planner ♡</h2>
+        <button class="close-btn" id="closeMenu">×</button>
+    </div>
+    <p class="menu-label">MENU</p>
+    <nav class="sidebar-nav">
+        <a href="index.html" class="nav-link"><span class="nav-icon">⌂</span><span data-en="Home" data-fr="Accueil">Home</span></a>
+        <a href="tasks.html" class="nav-link"><span class="nav-icon">✎</span><span data-en="My Tasks" data-fr="Mes tâches">My Tasks</span></a>
+        <a href="schedule.html" class="nav-link"><span class="nav-icon">▦</span><span data-en="Schedule" data-fr="Planning">Schedule</span></a>
+        <a href="exams.html" class="nav-link active"><span class="nav-icon">▤</span><span data-en="Exams" data-fr="Examens">Exams</span></a>
+        <a href="about.html" class="nav-link"><span class="nav-icon">♡</span><span data-en="About" data-fr="À propos">About</span></a>
+    </nav>
+    <div class="sidebar-bottom">♡ Study hard, dream big ♡</div>
+</aside>
+
+<div class="overlay" id="overlay"></div>
+
+<header class="top-header">
+    <div class="header-left">
+        <button class="menu-btn" id="openMenu">☰</button>
+        <h2 class="logo">Study Planner <span>♡</span></h2>
+    </div>
+    <button class="language-btn" id="languageBtn">FR</button>
+</header>
+
+<main class="container">
+
+    <section class="page-banner">
+        <div class="page-banner-text">
+            <h1 data-en="Upcoming Exams ♡"
+                data-fr="Examens à venir ♡">
+                Upcoming Exams ♡
+            </h1>
+
+            <p data-en="Prepare yourself and keep track of your exam dates."
+               data-fr="Préparez-vous et suivez les dates de vos examens.">
+                Prepare yourself and keep track of your exam dates.
+            </p>
+        </div>
+
+        <img src="images/exams.png" alt="Exams illustration">
+    </section>
+
+    <section class="page-content">
+
+        <h2 data-en="Add an Exam"
+            data-fr="Ajouter un examen">
+            Add an Exam
+        </h2>
+
+        <form class="planner-form" id="examForm">
+
+            <input type="text" id="examName"
+                   placeholder="Subject or exam name" required>
+
+            <input type="date" id="examDate" required>
+
+            <button type="submit" class="planner-btn full-width"
+                    data-en="+ Add Exam"
+                    data-fr="+ Ajouter un examen">
+                + Add Exam
+            </button>
+
+        </form>
+
+    </section>
+
+    <section class="page-content">
+
+        <h2 data-en="My Exams"
+            data-fr="Mes examens">
+            My Exams
+        </h2>
+
+        <div class="exam-grid" id="examList"></div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Study Planner | Made with ♡</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
